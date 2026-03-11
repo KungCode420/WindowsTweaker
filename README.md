@@ -1,3 +1,5 @@
+JOIN DISCORD https://discord.gg/uTJM6WYq7p
+
 # KungWindowsTool
 
 KungWindowsTool is a Windows tuning and maintenance app with a modern WPF interface.  
