@@ -32,7 +32,7 @@ It combines common system tweaks, cleanup tools, privacy controls, and built-in 
 
 ### UI and Workflow
 - Sidebar-based tab navigation.
-- Blue-themed branded interface.
+- Blue-themed interface.
 - Designed for streamlined in-app management of advanced Windows settings.
 
 ## Tabs Overview
